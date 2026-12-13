@@ -3,7 +3,7 @@ import pandas as pd
 from house_ml.data.download import ensure_dataset_exists
 
 
-HOUSING_CSV_PATH = Path("datasets/housing/housing.csv")
+HOUSING_CSV_PATH = Path("datasets/housing/housing/housing.csv")
 
 
 def load_housing_data() -> pd.DataFrame:
