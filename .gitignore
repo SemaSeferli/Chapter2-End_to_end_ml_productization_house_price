@@ -3,7 +3,6 @@ __pycache__/
 .venv/
 venv/
 .env
-datasets/
 .ipynb_checkpoints/
 .pytest_cache/
 .vscode/
